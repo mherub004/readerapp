@@ -160,3 +160,4 @@ if __name__ == "__main__":
     root = tk.Tk()
     app = TextReaderApp(root)
     root.mainloop()
+#test commit
